@@ -1,0 +1,23 @@
+agentId: ad9fbbf4-7bda-4881-8ed1-bb4030990def
+name: Amen Corner
+hasUi: true
+defaultView: app
+views:
+  - type: app
+    viewportFit: cover
+  - type: widget
+    name: Amen Corner
+    identifier: quest-widget
+    borderStyle: borderless
+    constraints:
+      minWidth: 168
+      minHeight: 168
+      maxWidth: 360
+      maxHeight: 360
+      defaultWidth: 168
+      defaultHeight: 168
+triggers:
+  - type: cron
+    defaultSchedule: "* * * * *"
+    entrypoint: main
+    name: Auto-Update Scores

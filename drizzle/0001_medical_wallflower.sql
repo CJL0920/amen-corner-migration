@@ -1,0 +1,1 @@
+ALTER TABLE `text_of_tournament` ADD `winning_image_url` text;

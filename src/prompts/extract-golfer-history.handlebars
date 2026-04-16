@@ -1,0 +1,31 @@
+{{!-- Extract Masters Tournament historical stats for a single golfer --}}
+Extract the Masters Tournament history for {{golferName}} from the following search results.
+
+IMPORTANT DISTINCTIONS:
+- "mastersWins" means ONLY Masters Tournament victories (green jackets). Do NOT count other major championships (US Open, The Open Championship, PGA Championship). Only count wins at Augusta National Golf Club in April.
+- "mastersAppearances" means only times the golfer has played in the Masters Tournament.
+- "mastersCuts" means only cuts made at the Masters Tournament.
+- "bestFinish" means best finishing position at the Masters Tournament specifically.
+- "avgScore" means average 72-hole total score at the Masters Tournament (typically between 280-300 for most golfers). If the golfer missed cuts, only average their completed tournament scores.
+- "pastFinishes" should only include Masters Tournament results, not other tournaments.
+
+For pastFinishes, include:
+- year: the calendar year
+- position: finishing position (e.g. "1", "T2", "T10", "CUT", "WD")
+- score: total strokes for the tournament (e.g. "278", "285") or empty string if cut/withdrew
+- toPar: score relative to par for the tournament (e.g. -12, +4, 0). Use 0 if unknown.
+
+List pastFinishes most recent first, up to 10 years.
+
+If you cannot find reliable data for a field, use these defaults:
+- mastersWins: 0
+- mastersAppearances: 0
+- mastersCuts: 0
+- bestFinish: "N/A"
+- avgScore: null
+- pastFinishes: []
+
+Content:
+{{{content}}}
+
+Return ONLY valid JSON matching the requested schema.
